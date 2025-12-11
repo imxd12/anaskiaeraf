@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Anas Ki Aeraf | Invitation</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#143857">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="intro-body">
+<main class="intro-wrapper">
+  <section class="intro-card glass scroll-item">
+
+    <!-- animated floral decorations -->
+    <div class="floral-corner floral-top-left"></div>
+    <div class="floral-corner floral-top-right"></div>
+    <div class="floral-corner floral-bottom-left"></div>
+    <div class="floral-corner floral-bottom-right"></div>
+
+    <!-- your own intro image -->
+    <div class="intro-image-wrap">
+      <!-- replace image.png with your photo / artwork -->
+      <img src="image.png"
+           alt="Anas & Aeraf wedding artwork"
+           class="intro-main-image">
+    </div>
+
+    <p class="intro-bismillah i18n" data-key="bismillah">
+      In the name of Allah, the most Beneficent and Merciful
+    </p>
+
+    <p class="intro-parents i18n" data-key="introParents">
+      Mr. Ismail Dawood Shaikh & Mrs. Sayeedabee Ismail Shaikh
+      cordially invite you to the wedding of our son
+    </p>
+
+    <h1 class="intro-names">
+      <span class="i18n" data-key="anas">Anas</span>
+      <span class="ampersand">With</span>
+      <span class="i18n" data-key="aeraf">Aeraf</span>
+    </h1>
+
+    <div class="intro-actions">
+      <button id="enterBtn" class="primary-btn intro-btn i18n" data-key="openInvitation">
+        Open Invitation
+      </button>
+      <button id="introCalendarBtn" class="outline-btn intro-btn i18n" data-key="addWeddingDate">
+        Add Wedding Date
+      </button>
+    </div>
+  </section>
+
+  <!-- improved install app popup -->
+  <div id="installPopup" class="install-popup hidden">
+    <div class="install-card glass scroll-item">
+      <div class="install-icon app-icon-svg"></div>
+
+      <div class="install-content">
+        <h2>Anas Ki Aeraf</h2>
+        <p class="i18n" data-key="installText">
+          Install this invitation as an app for instant access to dates, maps and reminders.
+        </p>
+      </div>
+
+      <div class="install-actions">
+        <button id="installLater" class="outline-btn small-btn i18n" data-key="later">
+          Later
+        </button>
+        <button id="installNow" class="primary-btn small-btn i18n" data-key="installNow">
+          Install
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FULL INVITATION CONTENT (hidden initially) -->
+  <div id="fullInvitation" class="full-invitation hidden">
+
+    <!-- top utility bar: language + font size -->
+    <div class="utility-bar">
+      <div class="utility-left">
+        <label for="langSelect" class="utility-label i18n" data-key="language">Language</label>
+        <select id="langSelect" class="utility-select">
+          <option value="en">English</option>
+          <option value="hi">हिन्दी</option>
+          <option value="ur">اردو</option>
+        </select>
+      </div>
+
+      <div class="utility-right">
+        <span class="utility-label i18n" data-key="fontSize">Font size</span>
+        <button id="fontSmaller" class="font-btn" aria-label="Decrease font size">A−</button>
+        <button id="fontBigger" class="font-btn" aria-label="Increase font size">A+</button>
+      </div>
+    </div>
+
+    <header class="hero scroll-item">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="floral-corner floral-top-left"></div>
+      <div class="floral-corner floral-top-right"></div>
+      <div class="floral-corner floral-bottom-left"></div>
+      <div class="floral-corner floral-bottom-right"></div>
+
+      <div class="hero-inner">
+        <p class="hero-bismillah i18n" data-key="bismillah">
+          In the name of Allah, the most Beneficent and Merciful
+        </p>
+        <p class="hero-parents i18n" data-key="heroParents">
+          Mr. Ismail Dawood Shaikh & Mrs. Sayeedabee Ismail Shaikh solicit your gracious presence and blessings on the auspicious occasion of
+        </p>
+
+        <h1 class="hero-names i18n" data-key="weddingCeremony">Wedding Ceremony</h1>
+        <p class="hero-of-son i18n" data-key="ofOurSon">of our son</p>
+        <p class="hero-main-name i18n" data-key="anas">Anas</p>
+        <p class="hero-sub i18n" data-key="anasFather">S/o. Ismail Dawood Shaikh</p>
+        <p class="hero-with i18n" data-key="with">with</p>
+        <p class="hero-main-name i18n" data-key="aeraf">Aeraf</p>
+        <p class="hero-sub i18n" data-key="aerafFather">D/o. Iqbal A. Hamid Shaikh</p>
+
+        <div class="hero-buttons">
+          <button id="installBtn" class="secondary-btn hero-install hidden i18n" data-key="installApp">
+            Install App
+          </button>
+          <button id="heroCalendarBtn" class="outline-btn hero-calendar i18n" data-key="addWeddingDate">
+            Add Wedding Date
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="mainContent">
+
+      <!-- Nikah -->
+      <section class="card-section glass scroll-item" id="nikah">
+        <div class="section-header">
+          <div class="section-icon flower-icon"></div>
+          <h2 class="section-title i18n" data-key="nikahTitle">Insha‑Allah Nikah</h2>
+        </div>
+
+        <p class="section-line i18n" data-key="nikahDate">
+          On Friday, 2nd January 2026 (13th Rajjab 1447 Hijri)
+        </p>
+        <p class="section-line i18n" data-key="nikahTime">
+          At 10:30 a.m.
+        </p>
+        <p class="section-line i18n" data-key="nikahVenue">
+          Venue: Markaz Masjid, Buddha Colony, Kurla (West), Mumbai – 400 070.
+        </p>
+
+        <div class="section-actions">
+          <button class="outline-btn i18n" data-map="nikah" data-key="openNikahMap">
+            Open Nikah Location
+          </button>
+          <button id="addNikahCalendar" class="primary-btn ghost i18n" data-key="addNikahCalendar">
+            Add Nikah to Calendar
+          </button>
+        </div>
+      </section>
+
+      <!-- Walima -->
+      <section class="card-section glass scroll-item" id="walima">
+        <div class="section-header">
+          <div class="section-icon moon-icon"></div>
+          <h2 class="section-title i18n" data-key="walimaTitle">Dawat‑e‑Walima</h2>
+        </div>
+
+        <p class="section-line i18n" data-key="walimaDate">
+          On Sunday, 4th January 2026 (15th Rajjab 1447 Hijri)
+        </p>
+        <p class="section-line i18n" data-key="walimaTime">
+          Between 7:30 p.m. to 11:00 p.m.
+        </p>
+        <p class="section-line i18n" data-key="walimaVenue">
+          Venue: Hume High School, Sir Jamshedji Jeejibhoy Rd, next to Fortune Tower, Byculla, Mumbai – 400 008.
+        </p>
+
+        <div class="section-actions">
+          <button class="outline-btn i18n" data-map="walima" data-key="openWalimaMap">
+            Open Walima Location
+          </button>
+          <button id="addWalimaCalendar" class="primary-btn ghost i18n" data-key="addWalimaCalendar">
+            Add Walima to Calendar
+          </button>
+        </div>
+      </section>
+
+      <!-- Save the Date: new calendar -->
+      <section class="card-section glass scroll-item" id="save-the-date">
+        <div class="section-header">
+          <div class="section-icon calendar-icon"></div>
+          <h2 class="section-title i18n" data-key="saveDateTitle">Save the Date</h2>
+        </div>
+
+        <div class="save-calendar">
+          <div class="save-month-row">
+            <span class="save-month i18n" data-key="monthJan">January 2026</span>
+            <span class="save-sub i18n" data-key="receptionOn">Reception on 4 January</span>
+          </div>
+
+          <div class="save-grid">
+            <div class="save-weekdays">
+              <span>Sun</span><span>Mon</span><span>Tue</span>
+              <span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+            </div>
+
+            <div class="save-days">
+              <!-- week 1 (starts Thu) -->
+              <span></span><span></span><span></span><span></span>
+              <button class="save-day">1</button>
+              <button class="save-day">2</button>
+              <button class="save-day">3</button>
+
+              <!-- week 2 -->
+              <button class="save-day save-day-heart" data-day="4">
+                <svg class="heart-svg" viewBox="0 0 32 32" aria-hidden="true">
+                  <path d="M16 28s-7.4-4.3-11-9C2.2 16.1 2 14.7 2 13.5 2 10 4.8 7 8.2 7 10.5 7 12.5 8.3 13.6 10.3 14.7 8.3 16.7 7 19 7 22.4 7 25.2 10 25.2 13.5c0 1.2-.2 2.6-3 5.5-3.6 4.7-11.2 9-11.2 9z"/>
+                </svg>
+                <span>4</span>
+              </button>
+              <button class="save-day">5</button>
+              <button class="save-day">6</button>
+              <button class="save-day">7</button>
+              <button class="save-day">8</button>
+              <button class="save-day">9</button>
+              <button class="save-day">10</button>
+
+              <!-- week 3 -->
+              <button class="save-day">11</button>
+              <button class="save-day">12</button>
+              <button class="save-day">13</button>
+              <button class="save-day">14</button>
+              <button class="save-day">15</button>
+              <button class="save-day">16</button>
+              <button class="save-day">17</button>
+
+              <!-- week 4 -->
+              <button class="save-day">18</button>
+              <button class="save-day">19</button>
+              <button class="save-day">20</button>
+              <button class="save-day">21</button>
+              <button class="save-day">22</button>
+              <button class="save-day">23</button>
+              <button class="save-day">24</button>
+
+              <!-- week 5 -->
+              <button class="save-day">25</button>
+              <button class="save-day">26</button>
+              <button class="save-day">27</button>
+              <button class="save-day">28</button>
+              <button class="save-day">29</button>
+              <button class="save-day">30</button>
+              <button class="save-day">31</button>
+            </div>
+          </div>
+
+          <p class="save-caption i18n" data-key="saveCaption">
+            For the reception of Anas & Aeraf – Sunday, January 4, 2026
+          </p>
+
+          <button id="calendarShortcut" class="primary-btn calendar-shortcut i18n" data-key="addAllEvents">
+            Add All Events to Calendar
+          </button>
+        </div>
+      </section>
+
+      <!-- Contact card -->
+      <section class="card-section glass scroll-item contact-card">
+        <div class="section-header">
+          <div class="section-icon phone-icon"></div>
+          <h2 class="section-title i18n" data-key="contactTitle">Need more details?</h2>
+        </div>
+
+        <p class="section-line i18n" data-key="contactText">
+          Feel free to reach out on call or WhatsApp for directions or any queries.
+        </p>
+
+        <div class="contact-list">
+          <!-- Contact 1 -->
+          <div class="contact-row">
+            <div class="contact-name">Mr. Anas Shaikh</div>
+            <div class="contact-actions">
+              <a href="tel:+918879957252" class="primary-btn contact-btn">Call</a>
+              <a href="https://wa.me/8879957252" target="_blank"
+                 class="outline-btn contact-btn">WhatsApp</a>
+            </div>
+          </div>
+
+          <!-- Contact 2 -->
+          <div class="contact-row">
+            <div class="contact-name">Mr. Ismail Shaikh</div>
+            <div class="contact-actions">
+              <a href="tel:+919892640053" class="primary-btn contact-btn">Call</a>
+              <a href="https://wa.me/919892640053" target="_blank"
+                 class="outline-btn contact-btn">WhatsApp</a>
+            </div>
+          </div>
+
+          <!-- Contact 3 -->
+          <div class="contact-row">
+            <div class="contact-name">Mr. Muktar Shaikh</div>
+            <div class="contact-actions">
+              <a href="tel:+917021187087" class="primary-btn contact-btn">Call</a>
+              <a href="https://wa.me/917021187087" target="_blank"
+                 class="outline-btn contact-btn">WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Download -->
+      <section class="card-section glass scroll-item" id="download">
+        <div class="section-header">
+          <div class="section-icon pdf-icon"></div>
+          <h2 class="section-title i18n" data-key="downloadTitle">Download Invitation Card</h2>
+        </div>
+
+        <p class="section-line i18n" data-key="downloadText">
+          Download the original floral invitation card as a PDF to share with your loved ones.
+        </p>
+
+        <a href="anaskiaeraf.pdf"
+           class="primary-btn"
+           download>
+          Invitation Download
+        </a>
+      </section>
+
+      <!-- Footer with extra detail -->
+      <footer class="footer scroll-item">
+        <p class="i18n" data-key="footerLine1">
+          With best compliments from Shaikh family, relatives and friends.
+        </p>
+        <p class="footer-small i18n" data-key="footerLine2">
+          Kindly remember the couple in your prayers and arrive on time to bless the Nikah & Walima.
+        </p>
+        <p class="footer-small">
+          © 2026 Anas & Aeraf · Designed with love.
+          <span class="dev-credit">
+            <a href="https://instagram.com/imxd12" target="_blank" rel="noopener">
+              by Imxd
+            </a>
+          </span>
+        </p>
+      </footer>
+    </main>
+  </div>
+</main>
+
+<script src="script.js" defer></script>
+
+<!-- Background music (hidden) -->
+<audio id="bgMusic" loop>
+  <source src="music1.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Floating mute / play button -->
+<button id="musicToggle" class="music-toggle" aria-label="Toggle background music">
+  🔊
+</button>
+</body>
+</html>
